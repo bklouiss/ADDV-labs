@@ -6,3 +6,5 @@ Lab assignment files for **Advanced Digital Design and Verification (ADDV)** cou
 - **Lab Assignments:** [Lab Assignments](https://adventlab.notion.site/Lab-Assignments-c8802565901683edbad781dab4502caf)
 
 This repository contains the lab files for the course, organized by lab.
+
+Editting to add to labs
